@@ -32,10 +32,3 @@ SkiFree is a single player skiing computer game developed by Chris Pirih who was
 
 When the user start up the game, a splash screen will appear showing the starting point of the game which consists of some instruction regarding the controls of the game whilst also displaying the time taken, distance made, speed, and style points at the right-hand corner of the game. The game could be start by using the mouse and arrow keys which controls the character of the game. If the user would like to pause the game simply press F3 to pause it whereas the user could also reset the game by pressing F2. The game will continue on after the in-game character reaches the finish point which allows the user to challenge themselves on far they could get.
 
-## User Interface
-
-When the user double tap on the game icon on their desktop, a splash screen will be shown to the user. In the splash screen will consist of instructions of the controls and the live statistics of the game which are the time taken, distance made, speed, and style points. 
-
-[[images/User_interface.png]]
-
-When the player would like to start the game, simply just move the mouse or press any of the arrow keys on the keyboard do so. The mouse and arrow keys are the only controls used to navigate the in-game character. The user could just restart the game by pressing F2 and F3 to pause the game. When the monster appeared there will be a sound cue of the monster voice, when the in-game character gets eaten by the monster the sound of the monster eating will appear.
