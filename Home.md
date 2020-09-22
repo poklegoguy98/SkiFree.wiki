@@ -55,3 +55,11 @@ On the top right corner of the game, there is a box displaying the scoreboard co
 [[images/Gameplay3.png]]
 
 And when the player passes 2,000 meters, a yeti will come out to chase and eat the skier and forcing the player to restart the game. The image above shows the skier already being eaten by the yeti.
+
+## Assets
+
+Assets used in SkiFree
+
+* ski32.exe //application to play the game with
+* yeti.mp3 //sound of the yeti monster
+* yeati.mp3 //sound of the yeti monster eating
