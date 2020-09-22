@@ -39,3 +39,19 @@ When the user double tap on the game icon on their desktop, a splash screen will
 [[images/User_interface.png]]
 
 When the player would like to start the game, simply just move the mouse or press any of the arrow keys on the keyboard do so. The mouse and arrow keys are the only controls used to navigate the in-game character. The user could just restart the game by pressing F2 and F3 to pause the game. When the monster appeared there will be a sound cue of the monster voice, when the in-game character gets eaten by the monster the sound of the monster eating will appear.
+
+## Gameplay
+
+SkiFree is a single player sports genre simulator game to navigate the skier to the end of the ski course. The player navigates the skier by using the mouse and the keyboard. There are several obstacles on the course such as trees, rocks, bumps and so on and the player needs to avoid them in order to get a better score. 
+
+[[images/Gameplay1.png]]
+
+The player can choose from 3 modes to play the game. The modes are shalom, freestyle and tree shalom. In the shalom mode, the player must navigate the skier to touch the flags placed on the course and pass the course within the shortest ammount of time. Tree shalom is basically the same with shalom in exception of the addition of the trees added to the course. And lastly, freestyle is the mode where the player has to jump on ramps or slopes to do tricks to add to their style score. Points will be deducted if the player crashes or did not land properly after jumping.
+
+[[images/Gameplay2.png]]
+
+On the top right corner of the game, there is a box displaying the scoreboard containing the elapsed time, speed, meters travelled and the style score of the player. 
+
+[[images/Gameplay3.png]]
+
+And when the player passes 2,000 meters, a yeti will come out to chase and eat the skier and forcing the player to restart the game. The image above shows the skier already being eaten by the yeti.
