@@ -1,0 +1,1 @@
+SkiFree is a single player sports genre game where the player has to navigate the skier to complete the course. 
