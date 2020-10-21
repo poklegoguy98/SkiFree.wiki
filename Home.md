@@ -60,6 +60,11 @@ And when the player passes 2,000 meters, a yeti will come out to chase and eat t
 
 Assets used in SkiFree
 
-* ski32.exe //application to play the game with
-* yeti.mp3 //sound of the yeti monster
-* yeati.mp3 //sound of the yeti monster eating
+* ski32.exe 
+* yeti.mp3 
+* yeati.mp3 
+* Yeti.jpg 
+* Skier.jpg
+* Map.jpg
+* Obstacles.jpg
+* Score.jpg
